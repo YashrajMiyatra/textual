@@ -383,5 +383,16 @@ If you run this app and press the ++t++ key, you should see the header update ac
     Note that there is no need to explicitly refresh the screen when setting the title attributes. This is an example of [reactivity](./reactivity.md), which we will cover later in the guide.
 
 ## What's next
+## Clipboard
 
+Textual apps can copy text to the system clipboard with [`App.copy_to_clipboard`](../api/app.md#textual.app.App.copy_to_clipboard) and inspect the most recent text copied inside the app via [`App.clipboard`](../api/app.md#textual.app.App.clipboard):
+
+```python
+self.copy_to_clipboard("Hello, world!")
+last_copied = self.clipboard
+```
+
+!!! note
+
+    `App.clipboard` only tracks text copied within the Textual app (not text copied elsewhere in the OS), and `copy_to_clipboard` may not be supported on all terminals (for example, macOS Terminal).
 In the following chapter we will learn more about how to apply styles to your widgets and app.
