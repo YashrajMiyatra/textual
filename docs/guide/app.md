@@ -399,16 +399,6 @@ last_copied = self.clipboard
 ## What's next
 
 In the following chapter we will learn more about how to apply styles to your widgets and app.
-## Clipboard
-
-Textual apps can copy text to the system clipboard with [`App.copy_to_clipboard`](../api/app.md#textual.app.App.copy_to_clipboard) and inspect the most recent text copied inside the app via [`App.clipboard`](../api/app.md#textual.app.App.clipboard):
-
-```python
-self.copy_to_clipboard("Hello, world!")
-last_copied = self.clipboard
-```
-
-!!! note
 
     `App.clipboard` only tracks text copied within the Textual app (not text copied elsewhere in the OS), and `copy_to_clipboard` may not be supported on all terminals (for example, macOS Terminal).
 In the following chapter we will learn more about how to apply styles to your widgets and app.
